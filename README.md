@@ -60,7 +60,7 @@ Animations and scrolling run at 59 to 64 frames per second with software renderi
 
 ### Dynamic Island
 
-[Dynamic Island](https://github.com/jvwaldrich0/dynamic-island) gets a quick note, that is there when you open Vitro Notepad. That is being made, not in a release yet.
+[Dynamic Island](https://github.com/jvwaldrich0/dynamic-island) takes a quick note, in its panel or beside it, and opens it here. Both work on the same file, so what you save here is there too. That is in [a pull request](https://github.com/jvwaldrich0/dynamic-island/pull/52), not in a release yet.
 
 ## Not here
 
