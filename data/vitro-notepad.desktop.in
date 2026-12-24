@@ -1,0 +1,25 @@
+[Desktop Entry]
+Type=Application
+Name=Vitro Notepad
+GenericName=Text editor
+GenericName[es]=Editor de texto
+GenericName[pt]=Bloco de texto
+Comment=Write notes and edit text files
+Comment[es]=Escribe notas y edita archivos de texto
+Comment[pt]=Escreva notas e edite arquivos de texto
+Exec=@CMAKE_INSTALL_FULL_BINDIR@/vitro-notepad %F
+Icon=@APP_ID@
+Terminal=false
+StartupNotify=true
+StartupWMClass=vitro-notepad
+Categories=Qt;KDE;Utility;TextEditor;
+Keywords=text;note;editor;notepad;txt;vitro;texto;nota;bloco;bloc;
+MimeType=text/plain;
+InitialPreference=0
+Actions=window;
+
+[Desktop Action window]
+Name=New window
+Name[es]=Ventana nueva
+Name[pt]=Nova janela
+Exec=@CMAKE_INSTALL_FULL_BINDIR@/vitro-notepad --new-window
