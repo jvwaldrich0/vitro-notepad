@@ -114,7 +114,7 @@ Early, and developed on one machine: Arch Linux, Plasma 6.7, Qt 6.12.
 
 - Tested on X11 and on Wayland (KWin), in virtual screens, with software rendering and with OpenGL on the processor.
 - The tests kill the app while it writes, fill the disk, close folders, change and delete the file from outside, and compare the bytes, in three locales.
-- Not tried: a real power cut, a real graphics card, input methods for Chinese or Japanese, a screen reader, right-to-left text beyond simple lines, folders on the network.
+- Not tried: a file dragged onto the window, a real touchpad, a real power cut, a real graphics card, input methods for Chinese or Japanese, a screen reader, right-to-left text beyond simple lines, folders on the network.
 
 The interface is in English, Portuguese and Spanish; the languages are in `i18n/`. To run the tests: `cmake --build build --target tst_notepad && ctest --test-dir build`.
 
