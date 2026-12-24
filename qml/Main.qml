@@ -82,7 +82,7 @@ Window {
         pad.current = index;
         ask.show(qsTr("Save %1?").arg(nameOf(doc)), qsTr("It has text that isn't saved in a file."), {
             yes: doc.path ? qsTr("Save") : qsTr("Save…"), done: () => save(doc, () => pad.close(pad.find(doc))),
-            other: qsTr("Don't save"), otherwise: () => pad.close(pad.find(doc))
+            other: qsTr("Don't save"), otherHarmful: true, otherwise: () => pad.close(pad.find(doc))
         });
     }
     function why(what, system) {
@@ -327,7 +327,7 @@ Window {
             ink: Theme.text
             accent: Theme.accent
             still: Theme.pace === 0
-            opacity: window.doc?.busy ? 0.4 : 1
+            opacity: window.doc?.busy && slow.on ? 0.4 : 1
             Behavior on opacity { NumberAnimation { duration: Theme.calm } }
             onMenuAsked: at => window.textMenu(editor.mapToItem(null, at.x, at.y))
             onZoomed: by => window.zoom(by)
