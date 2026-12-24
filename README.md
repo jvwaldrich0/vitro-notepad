@@ -77,7 +77,13 @@ cd vitro-notepad
 ./install.sh
 ```
 
-It installs for your user only, in `~/.local`. **Your default text editor stays as it is**; to change it, use "Open with" in Dolphin or the Default Applications page of System Settings. `./install.sh --remove` takes it out, and leaves the preferences and the texts that weren't saved.
+It installs for your user only, in `~/.local`. **Your default text editor stays as it is.** So that this is true even where no default was ever chosen, the app doesn't announce itself for text files: open them from its window, by dragging, or with "Open with" and "Other application" in Dolphin. To make it the default for plain text:
+
+```sh
+xdg-mime default io.github.jvwaldrich0.VitroNotepad.desktop text/plain
+```
+
+`./install.sh --remove` takes it out, and leaves the preferences and the texts that weren't saved.
 
 ## Keyboard
 
